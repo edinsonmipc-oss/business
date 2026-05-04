@@ -1,0 +1,10 @@
+{
+  "updated": "2026-05-04",
+  "sites": {
+    "antoniopaving": {"status": "200", "url": "https://antoniopaving.com"},
+    "toolshubpro": {"status": "200", "url": "https://toolshubpro.com.au"},
+    "primeproperty": {"status": null, "url": "https://primepropertymaintenance.au"}
+  },
+  "leads": {},
+  "notes": "Auto-generated daily at 8 AM"
+}

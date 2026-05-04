@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EdinsonMIPC — Digital Business Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #0f172a; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+
+    header {
+      text-align: center; padding: 64px 0 48px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: white; border-radius: 24px; margin-bottom: 48px;
+    }
+    header h1 { font-size: 48px; font-weight: 900; letter-spacing: -1px; margin-bottom: 16px; }
+    header h1 span { background: linear-gradient(135deg, #3b82f6, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    header p { font-size: 18px; color: #94a3b8; max-width: 500px; margin: 0 auto; line-height: 1.6; }
+    header .badge { display: inline-block; margin-top: 16px; padding: 6px 20px; border-radius: 999px; background: rgba(59,130,246,0.2); color: #60a5fa; font-size: 13px; font-weight: 600; border: 1px solid rgba(59,130,246,0.3); }
+
+    .section-title { font-size: 28px; font-weight: 800; text-align: center; margin-bottom: 32px; letter-spacing: -0.5px; }
+
+    .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 48px; }
+
+    .product-card {
+      background: white; border-radius: 20px; border: 1px solid #e2e8f0; overflow: hidden;
+      transition: all 0.3s; position: relative;
+    }
+    .product-card:hover { transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0,0,0,0.08); }
+
+    .product-card .banner {
+      padding: 40px 32px; position: relative; overflow: hidden;
+    }
+    .product-card .banner h2 { font-size: 24px; font-weight: 800; color: white; margin-bottom: 8px; position: relative; z-index: 1; }
+    .product-card .banner p { font-size: 14px; color: rgba(255,255,255,0.85); line-height: 1.5; position: relative; z-index: 1; }
+    .product-card .banner .icon { font-size: 64px; position: absolute; right: 24px; bottom: 16px; opacity: 0.3; }
+
+    .bg-1 { background: linear-gradient(135deg, #2563eb, #7c3aed); }
+    .bg-2 { background: linear-gradient(135deg, #059669, #10b981); }
+    .bg-3 { background: linear-gradient(135deg, #dc2626, #f97316); }
+    .bg-4 { background: linear-gradient(135deg, #7c3aed, #ec4899); }
+    .bg-5 { background: linear-gradient(135deg, #0891b2, #06b6d4); }
+
+    .product-card .body { padding: 24px 32px; }
+    .product-card .body .features { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .product-card .body .tag { padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #f1f5f9; color: #475569; }
+    .product-card .body .price { font-size: 14px; color: #64748b; margin-bottom: 16px; }
+    .product-card .body .price strong { color: #0f172a; font-size: 18px; }
+
+    .product-card .body .links { display: flex; gap: 10px; flex-wrap: wrap; }
+    .product-card .body .links a {
+      padding: 10px 20px; border-radius: 10px; font-weight: 600; font-size: 13px;
+      text-decoration: none; transition: all 0.2s;
+    }
+    .link-primary { background: #0f172a; color: white; }
+    .link-primary:hover { background: #1e293b; }
+    .link-secondary { background: #f1f5f9; color: #0f172a; }
+    .link-secondary:hover { background: #e2e8f0; }
+
+    .status-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr; gap: 16px; margin-bottom: 48px; }
+    .status-card { background: white; border-radius: 12px; padding: 20px; text-align: center; border: 1px solid #e2e8f0; }
+    .status-card .count { font-size: 28px; font-weight: 900; color: #0f172a; }
+    .status-card .label { font-size: 12px; color: #64748b; margin-top: 4px; }
+
+    .about { background: white; border-radius: 20px; padding: 48px; margin-bottom: 48px; border: 1px solid #e2e8f0; text-align: center; }
+    .about h2 { font-size: 24px; font-weight: 800; margin-bottom: 16px; }
+    .about p { font-size: 15px; color: #64748b; max-width: 600px; margin: 0 auto; line-height: 1.7; }
+
+    footer { text-align: center; padding: 48px 0; color: #94a3b8; font-size: 13px; }
+
+    @media (max-width: 600px) {
+      .products-grid, .status-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 32px; }
+      header { padding: 40px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🚀 <span>EdinsonMIPC</span> Digital Suite</h1>
+      <p>AI-powered tools and digital products built for modern businesses</p>
+      <div class="badge">5 Products · Built with Stripe · Deployed Globally</div>
+    </header>
+
+    <div class="status-grid">
+      <div class="status-card">
+        <div class="count">🧹</div>
+        <div class="label">CSV Cleaner Pro</div>
+      </div>
+      <div class="status-card">
+        <div class="count">✍️</div>
+        <div class="label">AI Content Writer</div>
+      </div>
+      <div class="status-card">
+        <div class="count">🖼️</div>
+        <div class="label">AI Image Tool</div>
+      </div>
+      <div class="status-card">
+        <div class="count">📄</div>
+        <div class="label">Resume Templates</div>
+      </div>
+      <div class="status-card">
+        <div class="count">🚀</div>
+        <div class="label">All Products Live</div>
+      </div>
+    </div>
+
+    <h2 class="section-title">Our Products</h2>
+    <div class="products-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <div class="banner bg-1">
+          <h2>🧹 CSV Cleaner Pro</h2>
+          <p>Clean, deduplicate, and transform CSV files in seconds. Upload, process, download.</p>
+          <div class="icon">📊</div>
+        </div>
+        <div class="body">
+          <div class="features">
+            <span class="tag">Flask</span>
+            <span class="tag">Stripe</span>
+            <span class="tag">CSV Processing</span>
+            <span class="tag">Deployed</span>
+          </div>
+          <div class="price">From <strong>$1.99/file</strong> or <strong>$9.99/mo</strong></div>
+          <div class="links">
+            <a href="https://csv-cleaner-pro.vercel.app" class="link-primary" target="_blank">🌐 Launch App</a>
+            <a href="https://github.com/edinsonmipc-oss/csv-cleaner-pro" class="link-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-card">
+        <div class="banner bg-2">
+          <h2>✍️ AI Content Writer</h2>
+          <p>Generate blog posts, LinkedIn content, product descriptions, and more with AI.</p>
+          <div class="icon">📝</div>
+        </div>
+        <div class="body">
+          <div class="features">
+            <span class="tag">Flask</span>
+            <span class="tag">OpenRouter</span>
+            <span class="tag">Stripe</span>
+            <span class="tag">5 Content Types</span>
+          </div>
+          <div class="price">From <strong>$0.99/piece</strong> or <strong>$14.99/mo</strong></div>
+          <div class="links">
+            <a href="https://huggingface.co/spaces/edinsonmipc/ai-content-writer" class="link-primary" target="_blank">🌐 Launch App</a>
+            <a href="https://github.com/edinsonmipc-oss/ai-content-writer" class="link-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-card">
+        <div class="banner bg-3">
+          <h2>🖼️ AI Image Tool</h2>
+          <p>Remove backgrounds and upscale images with one click. Drag & drop convenience.</p>
+          <div class="icon">🎨</div>
+        </div>
+        <div class="body">
+          <div class="features">
+            <span class="tag">Flask</span>
+            <span class="tag">rembg</span>
+            <span class="tag">Stripe</span>
+            <span class="tag">Drag & Drop</span>
+          </div>
+          <div class="price">From <strong>$2.98/image</strong> or <strong>$19.99/mo</strong></div>
+          <div class="links">
+            <a href="https://huggingface.co/spaces/edinsonmipc/ai-image-tool" class="link-primary" target="_blank">🌐 Launch App</a>
+            <a href="https://github.com/edinsonmipc-oss/ai-image-tool" class="link-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-card">
+        <div class="banner bg-4">
+          <h2>📄 Resume Templates</h2>
+          <p>10 professional resume templates. Edit in browser, export to PDF. ATS-friendly designs.</p>
+          <div class="icon">📋</div>
+        </div>
+        <div class="body">
+          <div class="features">
+            <span class="tag">HTML</span>
+            <span class="tag">Print to PDF</span>
+            <span class="tag">10 Designs</span>
+            <span class="tag">ATS-Friendly</span>
+          </div>
+          <div class="price"><strong>$17</strong> one-time · Lifetime access</div>
+          <div class="links">
+            <a href="/digital-products/" class="link-primary">🌐 View Templates</a>
+            <a href="https://gumroad.com/l/resume-templates" class="link-secondary" target="_blank">Buy on Gumroad</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 5: Dashboard Hub -->
+      <div class="product-card" style="grid-column: span 2;">
+        <div class="banner bg-5">
+          <h2>🚀 Business Dashboard</h2>
+          <p>The central hub for all EdinsonMIPC digital products. Monitor, manage, and grow your digital business empire.</p>
+          <div class="icon">📊</div>
+        </div>
+        <div class="body">
+          <div class="features">
+            <span class="tag">Static Site</span>
+            <span class="tag">GitHub Pages</span>
+            <span class="tag">Portfolio</span>
+            <span class="tag">All Products</span>
+          </div>
+          <div class="price">Your one-stop shop for all digital products</div>
+          <div class="links">
+            <a href="https://edinsonmipc-oss.github.io/business" class="link-primary" target="_blank">🌐 Live Dashboard</a>
+            <a href="https://github.com/edinsonmipc-oss/business" class="link-secondary" target="_blank">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="about">
+      <h2>💼 About This Business</h2>
+      <p>This suite of 5 digital business products was built by <strong>EdinsonMIPC</strong> as a complete, monetizable ecosystem. Each product uses Stripe for payments, follows best practices, and is ready for production deployment. Built with ❤️ and deployed globally.</p>
+    </div>
+
+    <footer>
+      <p>© 2026 EdinsonMIPC Digital Suite · Built with ❤️</p>
+      <p style="margin-top:4px;">All products secured with Stripe · Questions? hello@edinsonmipc.com</p>
+    </footer>
+  </div>
+</body>
+</html>

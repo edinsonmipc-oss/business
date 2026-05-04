@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Dark Resume</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; line-height: 1.6; background: #f8fafc; padding: 40px; }
+.page { max-width: 800px; margin: 0 auto; background: #0f172a; padding: 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.2); color: #e2e8f0; }
+.header { margin-bottom: 32px; }
+.header h1 { font-size: 32px; font-weight: 800; color: white; letter-spacing: -0.5px; }
+.header .title { font-size: 15px; color: #f59e0b; font-weight: 600; margin-top: 4px; }
+.header .contact { font-size: 12px; color: #64748b; margin-top: 10px; display: flex; gap: 16px; flex-wrap: wrap; }
+.section { margin-bottom: 24px; }
+.section h2 { font-size: 14px; font-weight: 700; color: #f59e0b; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; border-bottom: 1px solid #1e293b; padding-bottom: 8px; }
+.item { margin-bottom: 16px; }
+.item-header { margin-bottom: 4px; }
+.item-header h3 { font-size: 15px; font-weight: 700; color: white; }
+.item-header .sub { font-size: 13px; color: #f59e0b; }
+.item-header .date { font-size: 11px; color: #475569; }
+ul { padding-left: 18px; font-size: 13px; color: #94a3b8; }
+li { margin-bottom: 4px; }
+.skills { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill { background: #1e293b; color: #f59e0b; padding: 4px 12px; border-radius: 999px; font-size: 11px; font-weight: 600; border: 1px solid #334155; }
+@media print { body { padding: 0; background: white; } .page { box-shadow: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header"><h1>YOUR NAME</h1><div class="title">Professional Title</div><div class="contact"><span>📧 email@example.com</span><span>📱 (555) 123-4567</span><span>🔗 linkedin.com/in/yourprofile</span></div></div>
+  <div class="section"><h2>About</h2><p>Strategic professional with a track record of delivering measurable results. Passionate about innovation, collaboration, and continuous improvement.</p></div>
+  <div class="section"><h2>Experience</h2>
+    <div class="item"><div class="item-header"><h3>Job Title</h3><div class="sub">Company</div><div class="date">2021 — Present</div></div><ul><li>Key achievement with measurable outcomes</li><li>Led initiatives resulting in 35% improvement</li></ul></div>
+    <div class="item"><div class="item-header"><h3>Previous Role</h3><div class="sub">Previous Company</div><div class="date">2018 — 2021</div></div><ul><li>Managed strategic projects and teams</li></ul></div>
+  </div>
+  <div class="section"><h2>Education</h2><div class="item"><div class="item-header"><h3>Degree</h3><div class="sub">University</div><div class="date">20XX</div></div></div></div>
+  <div class="section"><h2>Skills</h2><div class="skills"><span class="skill">Leadership</span><span class="skill">Strategy</span><span class="skill">Project Management</span><span class="skill">Analytics</span><span class="skill">Communication</span></div></div>
+</div>
+</body>
+</html>

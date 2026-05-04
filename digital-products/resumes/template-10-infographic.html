@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infographic Skills Resume</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; color: #1e293b; line-height: 1.5; background: #fef2f2; padding: 40px; }
+.page { max-width: 800px; margin: 0 auto; background: white; padding: 40px; box-shadow: 0 4px 24px rgba(0,0,0,0.08); }
+.header { text-align: center; margin-bottom: 32px; background: linear-gradient(135deg, #dc2626, #f97316); padding: 32px; border-radius: 12px; color: white; }
+.header h1 { font-size: 32px; font-weight: 900; letter-spacing: -0.5px; }
+.header .title { font-size: 15px; opacity: 0.9; margin-top: 4px; }
+.header .contact { font-size: 12px; opacity: 0.8; margin-top: 12px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px; }
+.card { background: #f8fafc; border-radius: 12px; padding: 20px; border: 1px solid #e2e8f0; }
+.card h3 { font-size: 12px; font-weight: 700; color: #dc2626; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+.card-full { grid-column: 1 / -1; }
+.skill-bar { margin-bottom: 10px; }
+.skill-bar .label { font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 4px; }
+.skill-bar .bar { height: 8px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
+.skill-bar .fill { height: 100%; background: linear-gradient(90deg, #dc2626, #f97316); border-radius: 999px; width: 90%; }
+.skill-bar .fill.w80 { width: 80%; } .skill-bar .fill.w70 { width: 70%; } .skill-bar .fill.w85 { width: 85%; }
+.item { margin-bottom: 12px; }
+.item h4 { font-size: 13px; font-weight: 700; color: #0f172a; }
+.item .meta { font-size: 11px; color: #dc2626; }
+.item .date { font-size: 10px; color: #94a3b8; }
+.item p { font-size: 11px; color: #475569; margin-top: 2px; }
+ul { padding-left: 16px; font-size: 11px; color: #475569; }
+li { margin-bottom: 2px; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; }
+.tag { background: #fee2e2; color: #dc2626; padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 600; }
+@media print { body { padding: 0; background: white; } .page { box-shadow: none; } .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header"><h1>YOUR NAME</h1><div class="title">Professional Title | [Field]</div><div class="contact"><span>📧 email@example.com</span><span>📱 (555) 123-4567</span><span>🔗 linkedin.com/in/yourprofile</span></div></div>
+  <div class="grid">
+    <div class="card">
+      <h3>About Me</h3>
+      <p style="font-size:12px;color:#475569;">Passionate professional with X+ years of experience. Known for delivering results through strategic thinking and collaborative leadership.</p>
+    </div>
+    <div class="card">
+      <h3>Top Skills</h3>
+      <div class="skill-bar"><div class="label">Leadership</div><div class="bar"><div class="fill" style="width:95%"></div></div></div>
+      <div class="skill-bar"><div class="label">Project Management</div><div class="bar"><div class="fill w85"></div></div></div>
+      <div class="skill-bar"><div class="label">Communication</div><div class="bar"><div class="fill w90"></div></div></div>
+      <div class="skill-bar"><div class="label">Data Analysis</div><div class="bar"><div class="fill w80"></div></div></div>
+    </div>
+    <div class="card">
+      <h3>Experience</h3>
+      <div class="item"><h4>Job Title</h4><div class="meta">Company Name</div><div class="date">2021 — Present</div><p>Led key initiatives delivering measurable impact.</p></div>
+      <div class="item"><h4>Previous Role</h4><div class="meta">Previous Company</div><div class="date">2018 — 2021</div><p>Managed strategic projects and teams.</p></div>
+    </div>
+    <div class="card">
+      <h3>Education</h3>
+      <div class="item"><h4>Degree Name</h4><div class="meta">University</div><div class="date">20XX</div></div>
+    </div>
+    <div class="card card-full">
+      <h3>Technical Skills</h3>
+      <div class="tags">
+        <span class="tag">Skill 1</span><span class="tag">Skill 2</span><span class="tag">Skill 3</span>
+        <span class="tag">Skill 4</span><span class="tag">Skill 5</span><span class="tag">Skill 6</span>
+        <span class="tag">Skill 7</span><span class="tag">Skill 8</span><span class="tag">Skill 9</span>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

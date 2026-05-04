@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>10 Professional Resume Templates — Instant Download</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #0f172a; }
+    .container { max-width: 1000px; margin: 0 auto; padding: 24px; }
+    
+    header { text-align: center; padding: 48px 0 32px; }
+    header h1 { font-size: 40px; font-weight: 900; letter-spacing: -1px; margin-bottom: 16px; }
+    header h1 span { background: linear-gradient(135deg, #7c3aed, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    header p { font-size: 18px; color: #64748b; max-width: 600px; margin: 0 auto; line-height: 1.6; }
+    
+    .hero-cta { margin: 32px 0; text-align: center; }
+    .buy-btn {
+      display: inline-block; padding: 18px 48px; background: linear-gradient(135deg, #7c3aed, #ec4899);
+      color: white; font-size: 18px; font-weight: 700; border: none; border-radius: 12px;
+      cursor: pointer; text-decoration: none; transition: all 0.2s;
+    }
+    .buy-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(124,58,237,0.3); }
+    .buy-btn .sub { display: block; font-size: 13px; font-weight: 400; opacity: 0.8; margin-top: 4px; }
+    
+    .price-tag { text-align: center; margin: 20px 0; }
+    .price-tag .price { font-size: 48px; font-weight: 900; color: #0f172a; }
+    .price-tag .price span { font-size: 20px; font-weight: 400; color: #64748b; }
+    .price-tag .note { font-size: 14px; color: #64748b; margin-top: 8px; }
+    
+    .features { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin: 48px 0; }
+    .feature-card { background: white; border-radius: 16px; padding: 28px; text-align: center; border: 1px solid #e2e8f0; }
+    .feature-card .icon { font-size: 36px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { font-size: 13px; color: #64748b; line-height: 1.5; }
+    
+    .template-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 48px 0; }
+    .template-card {
+      background: white; border-radius: 16px; border: 1px solid #e2e8f0; overflow: hidden;
+      transition: all 0.2s; cursor: pointer;
+    }
+    .template-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.08); }
+    .template-card .preview {
+      height: 200px; display: flex; align-items: center; justify-content: center;
+      font-size: 48px; border-bottom: 1px solid #e2e8f0;
+    }
+    .template-card .info { padding: 20px; }
+    .template-card .info h3 { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+    .template-card .info p { font-size: 13px; color: #64748b; }
+    .template-card .info .badge { display: inline-block; margin-top: 8px; padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; background: #f3e8ff; color: #7c3aed; }
+    
+    .preview-1 { background: linear-gradient(135deg, #eff6ff, #dbeafe); }
+    .preview-2 { background: linear-gradient(135deg, #fef2f2, #fee2e2); }
+    .preview-3 { background: linear-gradient(135deg, #fdf2f8, #fce7f3); }
+    .preview-4 { background: linear-gradient(135deg, #f9fafb, #f3f4f6); }
+    .preview-5 { background: linear-gradient(135deg, #ecfeff, #cffafe); }
+    .preview-6 { background: linear-gradient(135deg, #faf5ff, #f3e8ff); }
+    .preview-7 { background: linear-gradient(135deg, #0f172a, #1e293b); color: white; }
+    .preview-8 { background: linear-gradient(135deg, #eff6ff, #dbeafe); }
+    .preview-9 { background: linear-gradient(135deg, #f0fdf4, #d1fae5); }
+    .preview-10 { background: linear-gradient(135deg, #fef2f2, #ffedd5); }
+    
+    .how-it-works { background: white; border-radius: 16px; padding: 40px; margin: 48px 0; border: 1px solid #e2e8f0; }
+    .how-it-works h2 { text-align: center; font-size: 24px; font-weight: 800; margin-bottom: 32px; }
+    .steps { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 24px; }
+    .step { text-align: center; }
+    .step .num { display: inline-flex; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #7c3aed, #ec4899); color: white; align-items: center; justify-content: center; font-weight: 800; font-size: 18px; margin-bottom: 16px; }
+    .step h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+    .step p { font-size: 13px; color: #64748b; line-height: 1.5; }
+    
+    .faq { margin: 48px 0; }
+    .faq h2 { text-align: center; font-size: 24px; font-weight: 800; margin-bottom: 24px; }
+    .faq-item { padding: 20px; border-bottom: 1px solid #e2e8f0; }
+    .faq-item h3 { font-size: 15px; font-weight: 700; margin-bottom: 8px; }
+    .faq-item p { font-size: 14px; color: #64748b; }
+    
+    footer { text-align: center; padding: 48px 0; color: #94a3b8; font-size: 13px; }
+    
+    @media (max-width: 600px) {
+      .features, .steps, .template-grid { grid-template-columns: 1fr; }
+      header h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📄 10 Professional <span>Resume Templates</span></h1>
+      <p>Land your dream job with a stunning, ATS-friendly resume. 10 unique designs — edit in any browser, print to PDF.</p>
+    </header>
+
+    <div class="price-tag">
+      <div class="price">$17 <span>USD</span></div>
+      <div class="note">One-time payment · Lifetime access · Instant download</div>
+    </div>
+
+    <div class="hero-cta">
+      <a class="buy-btn" href="https://gumroad.com/l/resume-templates" target="_blank">
+        🛒 Buy Now — Instant Access
+        <span class="sub">Download all 10 templates as editable HTML files</span>
+      </a>
+    </div>
+
+    <div class="features">
+      <div class="feature-card">
+        <div class="icon">🎨</div>
+        <h3>10 Unique Designs</h3>
+        <p>Modern, executive, creative, technical, minimalist, and more — one for every industry</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">✏️</div>
+        <h3>Easy to Edit</h3>
+        <p>Just open in any browser, Ctrl+P to save as PDF. Or edit the HTML directly — no special software needed</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">📱</div>
+        <h3>ATS-Friendly</h3>
+        <p>All templates are designed to pass Applicant Tracking Systems while looking stunning for human readers</p>
+      </div>
+    </div>
+
+    <h2 style="text-align:center;font-size:24px;font-weight:800;margin:48px 0 24px;">What's Included</h2>
+    <div class="template-grid">
+      <div class="template-card">
+        <div class="preview preview-1">📋</div>
+        <div class="info">
+          <h3>Modern Professional</h3>
+          <p>Clean, versatile design suitable for any industry. Blue accent with elegant layout.</p>
+          <span class="badge">Popular</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-2">👔</div>
+        <div class="info">
+          <h3>Executive</h3>
+          <p>Sophisticated serif design for C-suite and senior leadership roles.</p>
+          <span class="badge">Executive</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-3">🎨</div>
+        <div class="info">
+          <h3>Creative</h3>
+          <p>Bold pink accents and modern typography for creative professionals.</p>
+          <span class="badge">Creative</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-4">✨</div>
+        <div class="info">
+          <h3>Minimalist</h3>
+          <p>Clean, minimal design with plenty of white space. Perfect for modern roles.</p>
+          <span class="badge">Minimal</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-5">💻</div>
+        <div class="info">
+          <h3>Technical</h3>
+          <p>Monospace font design optimized for engineers, developers, and IT professionals.</p>
+          <span class="badge">Tech</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-6">🔮</div>
+        <div class="info">
+          <h3>Two-Column</h3>
+          <p>Sidebar layout with skills and contact info on the left, experience on the right.</p>
+          <span class="badge">Modern</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-7">🌙</div>
+        <div class="info">
+          <h3>Modern Dark</h3>
+          <p>Dark theme with gold accents — bold and unforgettable.</p>
+          <span class="badge">Unique</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-8">🎓</div>
+        <div class="info">
+          <h3>Academic</h3>
+          <p>Designed for professors, researchers, and PhDs with publications section.</p>
+          <span class="badge">Academic</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-9">🌱</div>
+        <div class="info">
+          <h3>Entry Level</h3>
+          <p>Highlight projects, education, and internships. Green accents convey growth.</p>
+          <span class="badge">Entry Level</span>
+        </div>
+      </div>
+      <div class="template-card">
+        <div class="preview preview-10">📊</div>
+        <div class="info">
+          <h3>Infographic</h3>
+          <p>Visual skill bars and card-based layout. Red gradient for impact.</p>
+          <span class="badge">Visual</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="how-it-works">
+      <h2>How It Works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Purchase & Download</h3>
+          <p>Buy once, get instant access to all 10 HTML templates</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Edit Your Info</h3>
+          <p>Open in any text editor or browser. Replace placeholder text with your details</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Export as PDF</h3>
+          <p>Open in browser, press Ctrl+P (Cmd+P on Mac), save as PDF. Done!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-item">
+        <h3>What format are the templates in?</h3>
+        <p>Each template is a self-contained HTML file. You can open them in any browser and use Ctrl+P to save as PDF. You can also edit the HTML directly in any text editor.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do I need any special software?</h3>
+        <p>No! Just a browser (Chrome, Firefox, Safari, Edge) to view and export to PDF. Optional: a text editor to customize content.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Are these ATS-friendly?</h3>
+        <p>Yes. All templates use standard HTML structure that Applicant Tracking Systems can parse. We avoid complex tables and graphics that might confuse ATS software.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I get a refund?</h3>
+        <p>Yes! If you're not satisfied, contact us within 30 days for a full refund.</p>
+      </div>
+    </div>
+
+    <div class="hero-cta" style="margin:48px 0;">
+      <a class="buy-btn" href="https://gumroad.com/l/resume-templates" target="_blank">
+        🛒 Buy Now — $17
+        <span class="sub">Lifetime access · Instant download · 30-day guarantee</span>
+      </a>
+    </div>
+
+    <footer>
+      <p>© 2026 Premium Resume Templates · All rights reserved</p>
+      <p style="margin-top:4px;">Questions? hello@resumetemplates.pro</p>
+    </footer>
+  </div>
+</body>
+</html>

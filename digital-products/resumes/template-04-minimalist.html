@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minimalist Clean Resume</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; color: #374151; line-height: 1.7; background: #f9fafb; padding: 40px; }
+.page { max-width: 780px; margin: 0 auto; background: white; padding: 64px; box-shadow: 0 2px 12px rgba(0,0,0,0.04); }
+.header { margin-bottom: 32px; }
+.header h1 { font-size: 28px; font-weight: 700; color: #111827; letter-spacing: 2px; text-transform: uppercase; }
+.header .title { font-size: 14px; color: #6b7280; margin-top: 4px; letter-spacing: 1px; }
+.header .contact { font-size: 12px; color: #9ca3af; margin-top: 12px; display: flex; gap: 20px; flex-wrap: wrap; }
+.section { margin-bottom: 28px; }
+.section h2 { font-size: 12px; font-weight: 600; color: #9ca3af; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px; }
+.item { margin-bottom: 20px; }
+.item-header { margin-bottom: 4px; }
+.item-header h3 { font-size: 15px; font-weight: 600; color: #111827; }
+.item-header .sub { font-size: 13px; color: #6b7280; }
+.item-header .date { font-size: 11px; color: #9ca3af; }
+ul { padding-left: 18px; font-size: 13px; color: #6b7280; }
+li { margin-bottom: 4px; }
+.skills { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.skill { font-size: 13px; color: #6b7280; } .skill::before { content: "— "; }
+hr { border: none; border-top: 1px solid #f3f4f6; margin: 24px 0; }
+@media print { body { padding: 0; background: white; } .page { box-shadow: none; padding: 56px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header"><h1>YOUR NAME</h1><div class="title">Professional Title</div><div class="contact"><span>email@example.com</span><span>(555) 123-4567</span><span>City, State</span></div></div>
+  <hr>
+  <div class="section"><h2>Summary</h2><p>Detail-oriented professional with proven expertise in [field]. Committed to delivering high-quality results through strategic thinking and meticulous execution.</p></div>
+  <div class="section"><h2>Experience</h2>
+    <div class="item"><div class="item-header"><h3>Job Title</h3><div class="sub">Company Name</div><div class="date">2022 — Present</div></div><ul><li>Key accomplishment driving measurable impact</li><li>Improved processes resulting in 20% efficiency gain</li></ul></div>
+    <div class="item"><div class="item-header"><h3>Previous Role</h3><div class="sub">Previous Company</div><div class="date">2019 — 2022</div></div><ul><li>Managed key projects from conception to delivery</li><li>Collaborated with cross-functional teams</li></ul></div>
+  </div>
+  <div class="section"><h2>Education</h2><div class="item"><div class="item-header"><h3>Degree</h3><div class="sub">University</div><div class="date">20XX</div></div></div></div>
+  <div class="section"><h2>Skills</h2><div class="skills"><span class="skill">Skill One</span><span class="skill">Skill Two</span><span class="skill">Skill Three</span><span class="skill">Skill Four</span><span class="skill">Skill Five</span></div></div>
+</div>
+</body>
+</html>
